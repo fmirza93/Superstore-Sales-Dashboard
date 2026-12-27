@@ -1,8 +1,8 @@
 # Superstore-Sales-Dashboard
-## Title
+## 📊 Title
 A dynamic, interactive Power BI solution built to explore retail sales performance—focusing on regional revenue, product category profitability, customer purchasing behavior, and predictive sales forecasting.
 
-## Description
+## 📝 Description
 The Superstore Sales & Forecasting Dashboard is a comprehensive Power BI report designed to transform raw retail transaction records into actionable business intelligence. The dashboard highlights core financial KPIs, geographic sales distribution, payment preferences, and time-series sales projections. This tool is intended for business analysts, retail managers, and supply chain planners seeking to optimize inventory, identify high-growth regions, and forecast future revenue.
 
 ## 🛠️ Tech Stack
@@ -57,4 +57,4 @@ To deliver an interactive, single-view executive tool that:
 * **YoY Growth & Short-Term Forecasting:** Year-over-year profit comparisons show strong 2020 outperformance in the second half of the year, while the **15-day sales forecast** equips managers with immediate visibility for short-term staffing and inventory replenishment.
 
 ## Screenshots / Demos
-![Superstore Sales Dashboard]([screenshots/superstore_dashboard.png](https://github.com/fmirza93/Superstore-Sales-Dashboard/blob/main/Superstore%20Sales%20Dashboard.jpg))
+![Superstore Sales Dashboard](Superstore%20Sales%20Dashboard.jpg)
